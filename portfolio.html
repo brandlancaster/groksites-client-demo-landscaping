@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Wrenloam Landscape Co.</title>
+  <meta name="description" content="A sample project gallery for Wrenloam Landscape Co., a fictional landscape company in Wrennvale. Photographs are generated for this demo.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://gs-demo-landscaping.pages.dev/portfolio">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wrenloam Landscape Co.">
+  <meta property="og:title" content="Portfolio | Wrenloam Landscape Co.">
+  <meta property="og:description" content="A sample project gallery for Wrenloam Landscape Co., a fictional landscape company in Wrennvale. Photographs are generated for this demo.">
+  <meta property="og:url" content="https://gs-demo-landscaping.pages.dev/portfolio">
+  <meta property="og:image" content="https://gs-demo-landscaping.pages.dev/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1B4A3A">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-banner">Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Wrenloam Landscape Co. is a fictional business.</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1B4A3A"/>
+          <path d="M16 26.5 C16 20 16 12.5 16 6.5" fill="none" stroke="#E8D5A3" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M16 9.2 C11.5 8 8.2 8.4 6.2 10.4 M16 12.6 C11 11.8 7.6 12.6 5.4 15 M16 16.2 C11.4 15.5 8.2 16.4 6.2 18.6 M16 19.8 C12.2 19.2 9.6 20 8 22 M16 9.2 C20.5 8 23.8 8.4 25.8 10.4 M16 12.6 C21 11.8 24.4 12.6 26.6 15 M16 16.2 C20.6 15.5 23.8 16.4 25.8 18.6 M16 19.8 C19.8 19.2 22.4 20 24 22" fill="none" stroke="#E7EEE6" stroke-width="1.35" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text"><span class="logo-name">Wrenloam</span><span class="logo-sub">Landscape Co.</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="plans.html">Plans</a>
+        <a href="portfolio.html" aria-current="page">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="estimate.html" class="btn-nav">Request an estimate</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="overline">Portfolio</p>
+        <h1>Sample projects, in the hills around Wrennvale.</h1>
+        <p>These photographs were generated for this demo. They are not from real client properties. On a live site, this gallery would show approved project photos.</p>
+      </div>
+    </header>
+
+    <section>
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Filter sample projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="lawn" aria-pressed="false">Lawn</button>
+          <button type="button" data-filter="planting" aria-pressed="false">Planting</button>
+          <button type="button" data-filter="hardscape" aria-pressed="false">Hardscape</button>
+          <button type="button" data-filter="water" aria-pressed="false">Water</button>
+        </div>
+        <div class="gallery" id="gallery">
+          <figure class="tile" data-tags="planting lawn">
+            <img src="images/front-yard.webp" alt="A flagstone walk through white flowering shrubs leading to a craftsman-style front door." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Planting</p>
+              <h3>Orchard Rill front garden</h3>
+              <p>Walk, lawn, and foundation planting for a fictional house in Orchard Rill.</p>
+            </figcaption>
+          </figure>
+          <figure class="tile" data-tags="planting">
+            <img src="images/design.webp" alt="A winding gravel path through mixed perennial borders and a red Japanese maple." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Planting</p>
+              <h3>Perennial walk, Quarry Hill</h3>
+              <p>A new path and mixed borders designed around existing trees.</p>
+            </figcaption>
+          </figure>
+          <figure class="tile" data-tags="hardscape">
+            <img src="images/hardscape.webp" alt="Limestone patio steps with a low stone wall, lavender, and a teak bench." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Hardscape</p>
+              <h3>Limestone terrace</h3>
+              <p>Steps, a sitting terrace, and planting pockets on a gentle grade.</p>
+            </figcaption>
+          </figure>
+          <figure class="tile" data-tags="hardscape">
+            <img src="images/patio.webp" alt="A pale stone dining patio with a teak table for four, gravel planting pockets, and ornamental grasses." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Hardscape</p>
+              <h3>Dining court, Southmere</h3>
+              <p>A quiet paved court with gravel edges and a simple planted screen.</p>
+            </figcaption>
+          </figure>
+          <figure class="tile" data-tags="lawn">
+            <img src="images/lawn.webp" alt="A striped green lawn curving along a tightly edged border of hydrangeas and summer flowers." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Lawn</p>
+              <h3>Lawn and border, Calder Bend</h3>
+              <p>A maintained lawn with a long, curved flowering edge.</p>
+            </figcaption>
+          </figure>
+          <figure class="tile" data-tags="hardscape">
+            <img src="images/path-lights.webp" alt="An irregular stone path at dusk, lit by low path lights and lined with hostas and shrubs." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Hardscape</p>
+              <h3>Evening path lighting</h3>
+              <p>Low lights along a flagstone walk, set to be useful after dark without glare.</p>
+            </figcaption>
+          </figure>
+          <figure class="tile" data-tags="water planting">
+            <img src="images/water.webp" alt="A rectangular mossy stone basin of still water surrounded by ferns and broadleaf plants." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Water</p>
+              <h3>Shade garden basin</h3>
+              <p>A simple stone basin in a fern court — still water, close planting.</p>
+            </figcaption>
+          </figure>
+          <figure class="tile" data-tags="planting">
+            <img src="images/native-slope.webp" alt="A hillside of ornamental grasses and purple coneflowers above a low stacked-stone wall." width="1000" height="750">
+            <figcaption>
+              <p class="chip">Planting</p>
+              <h3>Hillside planting, The Low Meadows</h3>
+              <p>Grasses and perennials on a slope, held by a low dry-stack wall.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band section-boxwood">
+      <div class="wrap">
+        <div>
+          <h2>Have a garden in mind?</h2>
+          <p>Request a free estimate. On a live site, we would walk the property and follow up with a written scope.</p>
+        </div>
+        <a class="btn" href="estimate.html">Request an estimate</a>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1B4A3A"/>
+          <path d="M16 26.5 C16 20 16 12.5 16 6.5" fill="none" stroke="#E8D5A3" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M16 9.2 C11.5 8 8.2 8.4 6.2 10.4 M16 12.6 C11 11.8 7.6 12.6 5.4 15 M16 16.2 C11.4 15.5 8.2 16.4 6.2 18.6 M16 19.8 C12.2 19.2 9.6 20 8 22 M16 9.2 C20.5 8 23.8 8.4 25.8 10.4 M16 12.6 C21 11.8 24.4 12.6 26.6 15 M16 16.2 C20.6 15.5 23.8 16.4 25.8 18.6 M16 19.8 C19.8 19.2 22.4 20 24 22" fill="none" stroke="#E7EEE6" stroke-width="1.35" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text"><span class="logo-name">Wrenloam</span><span class="logo-sub">Landscape Co.</span></span>
+          </a>
+          <p>Lawn care, planting, and outdoor spaces in the hills around Wrennvale. Wrennvale is a fictional town used for this demo.</p>
+          <p class="muted">27 Orchard Rill Road, Wrennvale<br>
+          <a href="tel:+15555550136">(555) 555-0136</a> · <a href="mailto:hello@wrenloam.example.com">hello@wrenloam.example.com</a></p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="plans.html">Plans</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About &amp; service area</a></li>
+            <li><a href="estimate.html">Free estimate</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Visit</h2>
+          <p>Site visits are by appointment. The address, phone, and email on this site are sample details for a fictional business.</p>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> Wrenloam Landscape Co. Sample content only.</span>
+        <span>Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Wrenloam Landscape Co. is a fictional business.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
